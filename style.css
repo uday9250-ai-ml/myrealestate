@@ -1,0 +1,7 @@
+cat > styles.css <<'CSS'
+/* minimal styles — use the earlier CSS if you want full look */
+body{font-family:Arial,Helvetica,sans-serif;background:#f6f6f6;margin:0}
+header{background:#0b5;color:#fff;padding:18px;text-align:center}
+main{padding:18px}
+footer{padding:12px;text-align:center;color:#666}
+CSS
